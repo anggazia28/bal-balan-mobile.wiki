@@ -1,12 +1,3 @@
-# Tugas Individu PBP
-
-## - Name : Angga Ziaurrohchman
-## - NPM : 2406495943
-## - Kelas : PBP E
-
-## Link Dokumentasi Tugas
-
-
 
 ### Jelaskan apa itu widget tree pada Flutter dan bagaimana hubungan parent-child (induk-anak) bekerja antar widget
 
